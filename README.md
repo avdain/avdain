@@ -1,6 +1,6 @@
 <pre>{
   "profile": {
-    "name": "Mikail B.",
+    "name": "Mikail Bagmaci",
     "role": "Software Engineer",
     "bio": "I love to build.",
     "status": "Always building"
